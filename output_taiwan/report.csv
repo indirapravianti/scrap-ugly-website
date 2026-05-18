@@ -1,0 +1,98 @@
+URL,Final URL,Title,Ugliness Score,Max Score,Score %,Screenshot,Flags,Error
+https://www.uni-president.com.tw,,::: 統一企業網站 :::,76,175,43%,output_taiwan/screenshots/www_uni-president_com_tw_9ecabf54.png,no_viewport: No viewport meta tag (not mobile-friendly) | excessive_inline_styles: 22 elements with inline styles | deprecated_html_tags: Found: font | fixed_width_layout: 38 fixed-width declarations | font_tags: 8 <font> tags | nested_tables: 1 nested table structures | no_favicon: No favicon link found | spacer_gifs: 2 spacer/1x1 images | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.cgpc.com.tw,,華夏海灣塑膠股份有限公司,46,175,26%,output_taiwan/screenshots/www_cgpc_com_tw_5ae4f57f.png,no_viewport: No viewport meta tag (not mobile-friendly) | deprecated_html_tags: Found: marquee | no_css_framework: No modern CSS framework detected | marquee_blink: 1 marquee/blink elements | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.water.gov.tw,,自來水全球資訊網 首頁,41,175,23%,output_taiwan/screenshots/www_water_gov_tw_1b585951.png,excessive_inline_styles: 26 elements with inline styles | fixed_width_layout: 11 fixed-width declarations | animated_gifs: 7 GIF images | excessive_images: 61 images on page | clashing_colors: 6 bright/clashing color values | no_favicon: No favicon link found,
+https://www.sampo.com.tw,,SAMPO聲寶,40,175,23%,output_taiwan/screenshots/www_sampo_com_tw_92fab2da.png,no_viewport: No viewport meta tag (not mobile-friendly) | fixed_width_layout: 21 fixed-width declarations | no_css_framework: No modern CSS framework detected | spacer_gifs: 1 spacer/1x1 images | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.singtex.com,,Manufacturer Functional Fabrics | Yarns | Garments | SINGTEX,37,175,21%,output_taiwan/screenshots/www_singtex_com_b473cb4a.png,excessive_inline_styles: 22 elements with inline styles | fixed_width_layout: 62 fixed-width declarations | excessive_images: 72 images on page | too_many_fonts: 7 different font families | spacer_gifs: 14 spacer/1x1 images,
+https://www.cht.com.tw,,中華電信 - 5G行動上網通話、HiNet光世代寬頻上網/市話、MOD影視娛樂及智慧生活應用 | 中華電信網路門市CHT.com.tw,36,175,21%,output_taiwan/screenshots/www_cht_com_tw_11c5e09e.png,excessive_inline_styles: 118 elements with inline styles | fixed_width_layout: 6 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 69 images on page | clashing_colors: 4 bright/clashing color values,
+https://www.kindom.com.tw,,冠德建設,35,175,20%,,excessive_inline_styles: 194 elements with inline styles | deprecated_html_tags: Found: font | fixed_width_layout: 371 fixed-width declarations | animated_gifs: 7 GIF images,
+https://www.cpc.com.tw,,台灣中油全球資訊網,35,175,20%,output_taiwan/screenshots/www_cpc_com_tw_a6f91a71.png,excessive_inline_styles: 60 elements with inline styles | fixed_width_layout: 22 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 66 images on page | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.moxa.com,,Moxa | Your Trusted Partner in Automation,31,175,18%,,"deprecated_html_tags: Found: font, center | fixed_width_layout: 577 fixed-width declarations | no_css_framework: No modern CSS framework detected | font_tags: 4 <font> tags",
+https://www.yuantabank.com.tw,,元大商業銀行,28,175,16%,output_taiwan/screenshots/www_yuantabank_com_tw_75330c8a.png,excessive_inline_styles: 94 elements with inline styles | fixed_width_layout: 35 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 110 images on page,
+https://www.tongtai.com.tw,,東台精機,27,175,15%,output_taiwan/screenshots/www_tongtai_com_tw_8913b14a.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.motcmpb.gov.tw,,交通部航港局 Maritime Port Bureau. MOTC,25,175,14%,output_taiwan/screenshots/www_motcmpb_gov_tw_330944bd.png,fixed_width_layout: 18 fixed-width declarations | no_css_framework: No modern CSS framework detected | animated_gifs: 42 GIF images | excessive_images: 146 images on page,
+https://www.kedge.com.tw,,根基營造 ｜構築永續城市的專業團隊,24,175,14%,output_taiwan/screenshots/www_kedge_com_tw_8e63c317.png,excessive_inline_styles: 67 elements with inline styles | fixed_width_layout: 29 fixed-width declarations | too_many_fonts: 11 different font families,
+https://www.usig.com.tw,,台聚關係企業,24,175,14%,output_taiwan/screenshots/www_usig_com_tw_db2f00e7.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.huaku.com.tw,,華固建設股份有限公司,24,175,14%,output_taiwan/screenshots/www_huaku_com_tw_b7455e5d.png,fixed_width_layout: 12 fixed-width declarations | excessive_images: 73 images on page | no_favicon: No favicon link found | spacer_gifs: 1 spacer/1x1 images,
+https://www.dlink.com.tw,,D-Link | MIT智慧網通解決方案,23,175,13%,,excessive_inline_styles: 33 elements with inline styles | fixed_width_layout: 23 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.ltc.com.tw,,聯騰專業電子線上購物,23,175,13%,output_taiwan/screenshots/www_ltc_com_tw_57623c41.png,excessive_inline_styles: 38 elements with inline styles | fixed_width_layout: 30 fixed-width declarations | excessive_images: 51 images on page,
+https://www.chroma.com.tw,,致茂電子 Chroma ATE Inc. | Traditional Chinese,22,175,13%,,excessive_inline_styles: 55 elements with inline styles | animated_gifs: 6 GIF images | excessive_images: 66 images on page,
+https://www.sinotech.com.tw,,(no title),20,175,11%,output_taiwan/screenshots/www_sinotech_com_tw_29fabf10.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.tta.gov.tw,,臺東航空站全球資訊網,20,175,11%,output_taiwan/screenshots/www_tta_gov_tw_b771f6f3.png,table_layout: 2 likely layout tables | excessive_images: 59 images on page,
+https://www.aptg.com.tw,,(no title),20,175,11%,output_taiwan/screenshots/www_aptg_com_tw_e0ea16c4.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.scsb.com.tw,,(no title),20,175,11%,output_taiwan/screenshots/www_scsb_com_tw_9ce3b292.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.advantech.com.tw,,研華共創物聯網世界的未來,18,175,10%,output_taiwan/screenshots/www_advantech_com_tw_a1a23fd3.png,deprecated_html_tags: Found: font | fixed_width_layout: 4 fixed-width declarations,
+https://www.laurel.com.tw,,桂冠食品Laurel,18,175,10%,output_taiwan/screenshots/www_laurel_com_tw_0f0b543c.png,no_css_framework: No modern CSS framework detected | excessive_images: 62 images on page | spacer_gifs: 1 spacer/1x1 images,
+https://www.acelon.com.tw,,Acelon Chemicals & Fiber Corporation. : Taiwan Yarn and Textile Expert,18,175,10%,output_taiwan/screenshots/www_acelon_com_tw_41e0f18e.png,excessive_inline_styles: 23 elements with inline styles | fixed_width_layout: 6 fixed-width declarations,
+https://www.walsin.com,,華新麗華｜Walsin Lihwa,18,175,10%,output_taiwan/screenshots/www_walsin_com_e60d2195.png,excessive_inline_styles: 21 elements with inline styles | clashing_colors: 22 bright/clashing color values,
+https://www.taiwancement.com,,台泥企業團 TCC GROUP HOLDINGS,18,175,10%,output_taiwan/screenshots/www_taiwancement_com_5a3dad4d.png,fixed_width_layout: 9 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 57 images on page,
+https://www.acc.com.tw,,亞洲水泥,18,175,10%,output_taiwan/screenshots/www_acc_com_tw_f9fbcbab.png,excessive_inline_styles: 29 elements with inline styles | fixed_width_layout: 19 fixed-width declarations,
+https://www.firstbank.com.tw,,(no title),16,175,9%,output_taiwan/screenshots/www_firstbank_com_tw_d671d5fd.png,fixed_width_layout: 8 fixed-width declarations | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.sinopac.com,,永豐金控 SinoPac Holdings (2890),15,175,9%,output_taiwan/screenshots/www_sinopac_com_75691db4.png,fixed_width_layout: 4 fixed-width declarations | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.fenc.com,,遠東新世紀,14,175,8%,output_taiwan/screenshots/www_fenc_com_08fa9b28.png,fixed_width_layout: 189 fixed-width declarations | too_many_fonts: 21 different font families,
+https://www.vedan.com.tw,,味丹企業,13,175,7%,output_taiwan/screenshots/www_vedan_com_tw_653d1f3d.png,fixed_width_layout: 8 fixed-width declarations | excessive_images: 93 images on page,
+https://www.liteon.com,,LITEON Technology | LITEON,10,175,6%,output_taiwan/screenshots/www_liteon_com_05b35f20.png,excessive_inline_styles: 23 elements with inline styles,
+https://www.trendnet.com,,TRENDnet | Home Networking & Surveillance – Networks People Trust,10,175,6%,output_taiwan/screenshots/www_trendnet_com_91e559ea.png,excessive_inline_styles: 24 elements with inline styles,
+https://www.ttet.com.tw,,大統益股份有限公司,10,175,6%,output_taiwan/screenshots/www_ttet_com_tw_78f8d090.png,no_favicon: No favicon link found | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.fpg.com.tw,,台塑企業,10,175,6%,output_taiwan/screenshots/www_fpg_com_tw_55bb1cf8.png,excessive_inline_styles: 33 elements with inline styles,
+https://www.railway.gov.tw,,國營臺灣鐵路股份有限公司,10,175,6%,output_taiwan/screenshots/www_railway_gov_tw_0ec45f97.png,excessive_inline_styles: 152 elements with inline styles,
+https://www.fetnet.net,,新網路世代 首選新遠傳-遠傳電信FETnet,10,175,6%,output_taiwan/screenshots/www_fetnet_net_93214da4.png,excessive_inline_styles: 88 elements with inline styles,
+https://www.tcb-bank.com.tw,,個人金融 | 合作金庫商業銀行官方網站,10,175,6%,,no_css_framework: No modern CSS framework detected | excessive_images: 133 images on page,
+https://www.ceci.com.tw,,歡迎瀏覽台灣世曦官方網站,8,175,5%,output_taiwan/screenshots/www_ceci_com_tw_62f1e1fc.png,no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.zyxel.com.tw,,兆勤科技 – 安全、人工智能雲網路解決方案的領導者,8,175,5%,output_taiwan/screenshots/www_zyxel_com_tw_9a8c442c.png,fixed_width_layout: 45 fixed-width declarations,
+https://www.heysong.com.tw,,黑松HeySong｜黑松股份有限公司,8,175,5%,output_taiwan/screenshots/www_heysong_com_tw_1df907e3.png,fixed_width_layout: 11 fixed-width declarations,
+https://www.shinkong.com.tw,,新光合成纖維,8,175,5%,output_taiwan/screenshots/www_shinkong_com_tw_1c765bf8.png,no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.thsrc.com.tw,,台灣高鐵 | Taiwan High Speed Rail,8,175,5%,output_taiwan/screenshots/www_thsrc_com_tw_ea861ea2.png,fixed_width_layout: 55 fixed-width declarations,
+https://www.tungho.com.tw,,東和紡織 | 環保機能短纖紡織專家,7,175,4%,output_taiwan/screenshots/www_tungho_com_tw_45e3e35c.png,old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.taisugar.com.tw,,台灣糖業股份有限公司官網,7,175,4%,output_taiwan/screenshots/www_taisugar_com_tw_3135ae0e.png,old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.microtek.com.tw,,"全友電腦掃描器| Microtek, 數位影像擷取的專家",5,175,3%,output_taiwan/screenshots/www_microtek_com_tw_40fd044b.png,no_css_framework: No modern CSS framework detected,
+https://www.imeifoods.com.tw,,義美食品全球資訊服務網,5,175,3%,,no_css_framework: No modern CSS framework detected,
+https://www.kingcar.com.tw,,金車關係事業 KING CAR GROUP,5,175,3%,output_taiwan/screenshots/www_kingcar_com_tw_15258124.png,no_css_framework: No modern CSS framework detected,
+https://www.kuangchuan.com,,光泉牧場企業網站,5,175,3%,output_taiwan/screenshots/www_kuangchuan_com_c6d9620a.png,excessive_images: 55 images on page,
+https://www.weichuan.com.tw,,味全 • 變革突破 成就共好 | 味全 • 變革突破 成就共好,5,175,3%,output_taiwan/screenshots/www_weichuan_com_tw_43c01411.png,no_css_framework: No modern CSS framework detected,
+https://www.makalot.com.tw,,聚陽實業股份有限公司,5,175,3%,output_taiwan/screenshots/www_makalot_com_tw_9e8b2230.png,no_css_framework: No modern CSS framework detected,
+https://www.csc.com.tw,,"中鋼公司,中國鋼鐵股份有限公司",5,175,3%,output_taiwan/screenshots/www_csc_com_tw_be2b1cae.png,no_css_framework: No modern CSS framework detected,
+https://www.yangming.com,,YangMing Marine Transport Corp.,5,175,3%,output_taiwan/screenshots/www_yangming_com_e0920a21.png,no_css_framework: No modern CSS framework detected,
+https://www.taipower.com.tw,,台灣電力公司,5,175,3%,output_taiwan/screenshots/www_taipower_com_tw_16788bc8.png,no_css_framework: No modern CSS framework detected,
+https://www.taiwanmobile.com,,台灣大哥大 | 給你美好數位生活的各種可能，大可飆速、大可響樂、大可回饋、大可永續，台灣大 大可能,5,175,3%,output_taiwan/screenshots/www_taiwanmobile_com_dfe1337f.png,no_css_framework: No modern CSS framework detected,
+https://www.teco.com.tw,,首頁 | TECO 東元電機,5,175,3%,output_taiwan/screenshots/www_teco_com_tw_9fb1ff04.png,no_css_framework: No modern CSS framework detected,
+https://www.rsea.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.continental-eng.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.bes.com.tw,,,0,0,0%,output_taiwan/screenshots/www_bes_com_tw_bc707b78.png,,Failed to fetch HTML
+https://www.dacineng.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.ruentex.com.tw,,潤泰集團全球服務網,0,175,0%,output_taiwan/screenshots/www_ruentex_com_tw_83cfe86b.png,,
+https://www.ctci.com.tw,,,0,0,0%,output_taiwan/screenshots/www_ctci_com_tw_6c4ea791.png,,Failed to fetch HTML
+https://www.china-eng.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.acer.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.asus.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.msi.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.gigabyte.com.tw,,,0,0,0%,output_taiwan/screenshots/www_gigabyte_com_tw_44413834.png,,Failed to fetch HTML
+https://www.hiwin.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.delta.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.weilichuan.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.standard-foods.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.lianhua.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.eclat.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.formosa-taffeta.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.nfrp.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.nanya.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.efpc.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.yfrg.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.fengyuan.com.tw,,,0,0,0%,output_taiwan/screenshots/www_fengyuan_com_tw_1e400700.png,,Failed to fetch HTML
+https://www.evergreen-marine.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.wanhai.com,,,0,0,0%,output_taiwan/screenshots/www_wanhai_com_f457c52e.png,,Failed to fetch HTML
+https://www.kerry.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.sagawa.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.farglory.com.tw,,,0,0,0%,output_taiwan/screenshots/www_farglory_com_tw_673a4ddb.png,,Failed to fetch HTML
+https://www.cathay-red.com.tw,,國泰建設,0,175,0%,output_taiwan/screenshots/www_cathay-red_com_tw_0665a30c.png,,
+https://www.dacingroup.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.chcg.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.tpech.gov.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.trtc.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.fareastone.com.tw,,,0,0,0%,output_taiwan/screenshots/www_fareastone_com_tw_2e200399.png,,Failed to fetch HTML
+https://www.sfc.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.grape-king.com,,,0,0,0%,,,Failed to fetch HTML
+https://www.sunrisegroup.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.pacific-electric.com.tw,,,0,0,0%,,,Failed to fetch HTML
+https://www.tatung.com.tw,,,0,0,0%,output_taiwan/screenshots/www_tatung_com_tw_96978bea.png,,Failed to fetch HTML
+https://www.sanlux.com.tw,,SANLUX台灣三洋,0,175,0%,output_taiwan/screenshots/www_sanlux_com_tw_6eb717c5.png,,

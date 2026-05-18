@@ -1,0 +1,93 @@
+URL,Final URL,Title,Ugliness Score,Max Score,Score %,Screenshot,Flags,Error
+https://www.treecare.co.uk,,Tree Surgery for homes and businesses  in London | Treecare Arboricultural Services Ltd | An ARB approved contractor,54,175,31%,output_uk/screenshots/www_treecare_co_uk_f9d906e8.png,excessive_inline_styles: 139 elements with inline styles | deprecated_html_tags: Found: font | fixed_width_layout: 33 fixed-width declarations | no_css_framework: No modern CSS framework detected | font_tags: 4 <font> tags | too_many_fonts: 12 different font families | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.heatforce.co.uk,,Heatforce – Your Award-Winning Renewable Energy Partner,45,175,26%,output_uk/screenshots/www_heatforce_co_uk_fd036099.png,excessive_inline_styles: 32 elements with inline styles | fixed_width_layout: 62 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values | too_many_fonts: 17 different font families | spacer_gifs: 5 spacer/1x1 images,
+https://www.breadahead.com,,"Bread Ahead Bakery | Doughnuts, Sourdough & Coffee | Baking Class",45,175,26%,output_uk/screenshots/www_breadahead_com_17e130c8.png,excessive_inline_styles: 80 elements with inline styles | fixed_width_layout: 78 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 25 bright/clashing color values | too_many_fonts: 16 different font families | spacer_gifs: 2 spacer/1x1 images,
+https://www.turfonline.co.uk,,TurfOnline | The UK's Leading Lawn Turf Supplier,44,175,25%,output_uk/screenshots/www_turfonline_co_uk_f788f798.png,excessive_inline_styles: 110 elements with inline styles | fixed_width_layout: 290 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 118 images on page | clashing_colors: 22 bright/clashing color values | spacer_gifs: 1 spacer/1x1 images,
+https://www.endoftenancylondon.co.uk,,End of Tenancy London – Deposit Back Guaranteed!,42,175,24%,output_uk/screenshots/www_endoftenancylondon_co_uk_d9b3b6aa.png,excessive_inline_styles: 24 elements with inline styles | fixed_width_layout: 20 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values | no_favicon: No favicon link found | spacer_gifs: 1 spacer/1x1 images,
+https://www.plantsgalore.co.uk,,Plants Galore | Garden Plant Supermarkets,41,175,23%,output_uk/screenshots/www_plantsgalore_co_uk_e3a23d66.png,excessive_inline_styles: 52 elements with inline styles | fixed_width_layout: 20 fixed-width declarations | animated_gifs: 4 GIF images | clashing_colors: 28 bright/clashing color values | spacer_gifs: 1 spacer/1x1 images,
+https://www.pghpestcontrol.co.uk,,PGH Pest Control & Prevention | Solving pest problems others can't,37,175,21%,output_uk/screenshots/www_pghpestcontrol_co_uk_e532f258.png,excessive_inline_styles: 26 elements with inline styles | fixed_width_layout: 281 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values | too_many_fonts: 8 different font families,
+https://www.hawkinslogistics.co.uk,,UK Logistic Solutions & Warehousing Specialists | Hawkins Logistics,34,175,19%,output_uk/screenshots/www_hawkinslogistics_co_uk_936f3b66.png,excessive_inline_styles: 188 elements with inline styles | fixed_width_layout: 61 fixed-width declarations | clashing_colors: 22 bright/clashing color values | spacer_gifs: 1 spacer/1x1 images,
+https://www.ukpackaging.com,,UK Packaging - Packaging Materials Delivered Next Day From UKPackaging.com,33,175,19%,output_uk/screenshots/www_ukpackaging_com_3d759d96.png,excessive_inline_styles: 37 elements with inline styles | deprecated_html_tags: Found: center | fixed_width_layout: 36 fixed-width declarations | excessive_images: 81 images on page,
+https://www.instantprint.co.uk,,"instantprint - Online Printing Company UK, Printing Services Near Me | instantprint",33,175,19%,output_uk/screenshots/www_instantprint_co_uk_9da1d848.png,excessive_inline_styles: 22 elements with inline styles | deprecated_html_tags: Found: u | fixed_width_layout: 5 fixed-width declarations | excessive_images: 69 images on page,
+https://www.pcjones.co.uk,,P C Jones Industrial Cleaning Equipment - Service | Sales | Hire,32,175,18%,output_uk/screenshots/www_pcjones_co_uk_ad205e1d.png,fixed_width_layout: 292 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 92 images on page | clashing_colors: 5 bright/clashing color values | too_many_fonts: 29 different font families,
+https://www.screwfix.com,,Screwfix | The UK's Leading Retailer of Trade Tools & Hardware | Screwfix,32,175,18%,output_uk/screenshots/www_screwfix_com_f6b6dfe6.png,excessive_inline_styles: 55 elements with inline styles | fixed_width_layout: 185 fixed-width declarations | too_many_fonts: 8 different font families | spacer_gifs: 2 spacer/1x1 images,
+https://www.readconstruction.co.uk,,Read Construction,31,175,18%,output_uk/screenshots/www_readconstruction_co_uk_edaf7829.png,excessive_inline_styles: 23 elements with inline styles | fixed_width_layout: 6 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.greenthumb.co.uk,,GreenThumb Lawn Care Treatment for Healthier Grass,31,175,18%,,excessive_inline_styles: 336 elements with inline styles | fixed_width_layout: 71 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 8 bright/clashing color values,
+https://www.goodfabs.com,,GoodFabs |  Performance Engineering | UK | +44 (0)1844 202850,29,175,17%,,excessive_inline_styles: 325 elements with inline styles | fixed_width_layout: 374 fixed-width declarations | excessive_images: 52 images on page | too_many_fonts: 36 different font families,
+https://www.signagelive.com,,Signagelive Access Hub - Navori Labs,28,175,16%,output_uk/screenshots/www_signagelive_com_c8ef236e.png,fixed_width_layout: 5 fixed-width declarations | no_css_framework: No modern CSS framework detected | animated_gifs: 13 GIF images | clashing_colors: 22 bright/clashing color values,
+https://www.fantasticgardeners.co.uk,,Gardening Services in London | Trusted Fantastic Gardeners,27,175,15%,output_uk/screenshots/www_fantasticgardeners_co_uk_7910bb56.png,fixed_width_layout: 65 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 4 bright/clashing color values | too_many_fonts: 7 different font families,
+https://www.dyno.com,,Dyno-Rod Local Drains & Plumbing Experts | Fixed-Price | 24/7,26,175,15%,output_uk/screenshots/www_dyno_com_6036d961.png,excessive_inline_styles: 26 elements with inline styles | fixed_width_layout: 16 fixed-width declarations | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.eddiestobart.com,,Home - Stobart,26,175,15%,,fixed_width_layout: 136 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 55 images on page | clashing_colors: 22 bright/clashing color values,
+https://www.palletways.com,,Europe’s Leading Pallet Delivery Network | Palletways,26,175,15%,output_uk/screenshots/www_palletways_com_773e6750.png,excessive_inline_styles: 21 elements with inline styles | fixed_width_layout: 14 fixed-width declarations | clashing_colors: 22 bright/clashing color values,
+https://www.domesticcleaning.co.uk,,Domestic Cleaning Bureau - Housekeeping Services in London,24,175,14%,,fixed_width_layout: 29 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values | no_favicon: No favicon link found,
+https://www.fitzbillies.com,,Fitzbillies Cambridge,23,175,13%,output_uk/screenshots/www_fitzbillies_com_2d9c8a6a.png,excessive_inline_styles: 162 elements with inline styles | fixed_width_layout: 1731 fixed-width declarations | excessive_images: 118 images on page,
+https://www.hedgesonline.com,,Shop Premium Hedging Plants | Nationwide Delivery | Mathias Nurseries,23,175,13%,output_uk/screenshots/www_hedgesonline_com_7036e419.png,excessive_inline_styles: 68 elements with inline styles | fixed_width_layout: 49 fixed-width declarations | excessive_images: 77 images on page,
+https://www.myjobquote.co.uk,,MyJobQuote.co.uk - Find a Local Tradesman near you,22,175,13%,output_uk/screenshots/www_myjobquote_co_uk_43003047.png,excessive_inline_styles: 124 elements with inline styles | excessive_images: 72 images on page | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.londonhousecleaners.co.uk,,House Cleaning Services London - London House Cleaners,21,175,12%,output_uk/screenshots/www_londonhousecleaners_co_uk_c4d83570.png,fixed_width_layout: 56 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.saxoprint.co.uk,,Online print shop - printing services for business needs  ∙ SAXOPRINT,21,175,12%,output_uk/screenshots/www_saxoprint_co_uk_7bcd3135.png,fixed_width_layout: 62 fixed-width declarations | excessive_images: 55 images on page | clashing_colors: 9 bright/clashing color values,
+https://www.enviroguardpestcontrol.co.uk,,EnviroGuard Pest Control in Cumbria and North Lancashire,21,175,12%,output_uk/screenshots/www_enviroguardpestcontrol_co_uk_f243b411.png,fixed_width_layout: 33 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.tlc-direct.co.uk,,TLC Electrical Supplies,21,175,12%,output_uk/screenshots/www_tlc-direct_co_uk_b214df62.png,fixed_width_layout: 48 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 51 images on page | no_favicon: No favicon link found,
+https://www.electricalsafetyfirst.org.uk,,Electrical Safety First - Powering change + saving lives,21,175,12%,output_uk/screenshots/www_electricalsafetyfirst_org_uk_53b051b1.png,fixed_width_layout: 848 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 5 bright/clashing color values,
+https://www.boxshop.co.uk,,(no title),20,175,11%,output_uk/screenshots/www_boxshop_co_uk_8e62dbb6.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.fantasticservices.com,,Book Home & Garden Services in 30 Seconds Online | Fantastic Services,19,175,11%,output_uk/screenshots/www_fantasticservices_com_bf794ab3.png,fixed_width_layout: 99 fixed-width declarations | no_css_framework: No modern CSS framework detected | too_many_fonts: 11 different font families,
+https://www.bothams.co.uk,,Estate Agents in Chesterfield - Bothams,18,175,10%,output_uk/screenshots/www_bothams_co_uk_dea9b5fb.png,deprecated_html_tags: Found: u | fixed_width_layout: 16 fixed-width declarations,
+https://www.plumbingforce.co.uk,,Plumbers & Gas Engineers | Your Local Experts | Plumbing Force,16,175,9%,,fixed_width_layout: 73 fixed-width declarations | clashing_colors: 29 bright/clashing color values,
+https://www.growersorganics.com,,"Growers Organics - Organic Vegetable Plants, Herbs & Seeds",16,175,9%,output_uk/screenshots/www_growersorganics_com_7936e7c3.png,fixed_width_layout: 20 fixed-width declarations | clashing_colors: 22 bright/clashing color values,
+https://www.gardensite.co.uk,,GardenSite - 25+ Years Online | Secure Shopping | Thousands of Reviews | GardenSite,16,175,9%,output_uk/screenshots/www_gardensite_co_uk_3393e2e9.png,fixed_width_layout: 59 fixed-width declarations | excessive_images: 136 images on page | no_favicon: No favicon link found,
+https://www.aspect.co.uk,,Aspect | No.1 for Maintenance Services,16,175,9%,output_uk/screenshots/www_aspect_co_uk_5a7e130d.png,fixed_width_layout: 11 fixed-width declarations | clashing_colors: 22 bright/clashing color values,
+https://www.tuffnells.co.uk,,Tuffnells | Delivery | United Kingdom,14,175,8%,output_uk/screenshots/www_tuffnells_co_uk_9b7fdde9.png,fixed_width_layout: 310 fixed-width declarations | too_many_fonts: 14 different font families,
+https://www.hss.com,,Tool & Equipment Hire & Sales | HSS DIY - UK's Leading Tool Hire Supplier,13,175,7%,output_uk/screenshots/www_hss_com_a1d7b4e7.png,fixed_width_layout: 80 fixed-width declarations | excessive_images: 83 images on page,
+https://www.technocover.co.uk,,Steel security solutions for protecting and preventing unauthorised access - Technocover,13,175,7%,,fixed_width_layout: 25 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.jendev.com,,Jendev: Utility Billing Software Solutions,13,175,7%,output_uk/screenshots/www_jendev_com_39123b53.png,fixed_width_layout: 7 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.plumberparts.co.uk,,(no title),11,175,6%,output_uk/screenshots/www_plumberparts_co_uk_5ece8b34.png,fixed_width_layout: 8 fixed-width declarations | no_favicon: No favicon link found,
+https://www.ovenclean.com,,Oven Cleaning | Ovenclean Professional Oven Cleaners,11,175,6%,output_uk/screenshots/www_ovenclean_com_50848202.png,clashing_colors: 22 bright/clashing color values | no_favicon: No favicon link found,
+https://www.allflex.co.uk,,Thanks for joining us,8,175,5%,output_uk/screenshots/www_allflex_co_uk_07ef7a62.png,fixed_width_layout: 5 fixed-width declarations,
+https://www.ratedpeople.com,,Find a tradesperson: local trusted traders | Rated People,8,175,5%,output_uk/screenshots/www_ratedpeople_com_f0f1a335.png,fixed_width_layout: 83 fixed-width declarations,
+https://www.denbighshire.co.uk,,ANY Web,5,175,3%,output_uk/screenshots/www_denbighshire_co_uk_1110e120.png,no_css_framework: No modern CSS framework detected,
+https://www.signarama.co.uk,,Signarama,5,175,3%,output_uk/screenshots/www_signarama_co_uk_42b8190f.png,no_css_framework: No modern CSS framework detected,
+https://www.pimlicoplumbers.com,,,0,0,0%,,,Failed to fetch HTML
+https://www.aspectmaintenance.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.homecure.co.uk,,HOMECURE.CO.UK - For Sale,0,175,0%,output_uk/screenshots/www_homecure_co_uk_88de96d7.png,,
+https://www.jimtheheatingengineer.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.myplumber.com,,,0,0,0%,output_uk/screenshots/www_myplumber_com_358e20ca.png,,Failed to fetch HTML
+https://www.aquaflowheating.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.jpcarpentry.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.richardsonconstruction.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.amberalehouse.com,,,0,0,0%,,,Failed to fetch HTML
+https://www.stonebridgeconstruction.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.selfdrive.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.hirebase.co.uk,,,0,0,0%,output_uk/screenshots/www_hirebase_co_uk_151aad3e.png,,Failed to fetch HTML
+https://www.customboxes.co.uk,,,0,0,0%,output_uk/screenshots/www_customboxes_co_uk_51e5de91.png,,Failed to fetch HTML
+https://www.dairyequipment.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.faringdon-engineering.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.manup-engineering.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.warrensbakerycheshire.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.greenhalghsbakery.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.thecakeshop.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.cakesbyrobinhud.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.conditorandcook.com,,,0,0,0%,,,Failed to fetch HTML
+https://www.thewelshcakestall.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.manzes.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.bartlettree.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.johnstonlandscaping.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.molly-maid.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.merrymaidscornwall.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.servicemaster.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.streetprintltd.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.ashfieldsigns.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.signdesignltd.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.speedysigns.co.uk,,,0,0,0%,output_uk/screenshots/www_speedysigns_co_uk_1f0e0569.png,,Failed to fetch HTML
+https://www.knighttransportation.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.aplarke.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.tplinehaulage.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.allportcargo.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.pestcontroluk.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.pestwiseltd.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.pestforce.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.abatepestmanagement.co.uk,,,0,0,0%,output_uk/screenshots/www_abatepestmanagement_co_uk_e659d9ac.png,,Failed to fetch HTML
+https://www.totalbird.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.countrypestcontrol.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.roofingmegastore.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.avonlineelectrical.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.certaselectrical.co.uk,,,0,0,0%,,,Failed to fetch HTML
+https://www.localroof.co.uk,,,0,0,0%,,,Failed to fetch HTML

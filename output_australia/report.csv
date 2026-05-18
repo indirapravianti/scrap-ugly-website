@@ -1,0 +1,102 @@
+URL,Final URL,Title,Ugliness Score,Max Score,Score %,Screenshot,Flags,Error
+https://www.graincorp.com.au,,Home - GrainCorp,45,175,26%,output_australia/screenshots/www_graincorp_com_au_361b4088.png,excessive_inline_styles: 52 elements with inline styles | fixed_width_layout: 698 fixed-width declarations | excessive_images: 55 images on page | clashing_colors: 22 bright/clashing color values | too_many_fonts: 15 different font families | spacer_gifs: 1 spacer/1x1 images,
+https://www.gwa.com.au,,Home - GWA,44,175,25%,output_australia/screenshots/www_gwa_com_au_175d6b01.png,excessive_inline_styles: 103 elements with inline styles | fixed_width_layout: 490 fixed-width declarations | animated_gifs: 95 GIF images | excessive_images: 192 images on page | clashing_colors: 36 bright/clashing color values | too_many_fonts: 25 different font families,
+https://www.regisresources.com,,Regis Resources - Home,37,175,21%,output_australia/screenshots/www_regisresources_com_e62acc09.png,excessive_inline_styles: 22 elements with inline styles | fixed_width_layout: 96 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values | too_many_fonts: 14 different font families,
+https://www.codan.com.au,,Home - CODAN,34,175,19%,output_australia/screenshots/www_codan_com_au_67a167a2.png,excessive_inline_styles: 80 elements with inline styles | fixed_width_layout: 48 fixed-width declarations | clashing_colors: 22 bright/clashing color values | spacer_gifs: 1 spacer/1x1 images,
+https://www.adbri.com.au,,Home - Adbri,31,175,18%,output_australia/screenshots/www_adbri_com_au_6f8a783d.png,excessive_inline_styles: 43 elements with inline styles | fixed_width_layout: 29 fixed-width declarations | excessive_images: 54 images on page | clashing_colors: 22 bright/clashing color values,
+https://www.qube.com.au,,Qube Holdings LTD | Australia’s largest Logistics Provider,31,175,18%,output_australia/screenshots/www_qube_com_au_8319da38.png,excessive_inline_styles: 53 elements with inline styles | fixed_width_layout: 48 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.team.net.au,,TEAM – Transport Engineering and Management,31,175,18%,output_australia/screenshots/www_team_net_au_0fc8a0d2.png,excessive_inline_styles: 40 elements with inline styles | fixed_width_layout: 83 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.worley.com,,Welcome to Worley - Worley,31,175,18%,output_australia/screenshots/www_worley_com_7e0bdf71.png,excessive_inline_styles: 79 elements with inline styles | fixed_width_layout: 38 fixed-width declarations | no_css_framework: No modern CSS framework detected | spacer_gifs: 1 spacer/1x1 images,
+https://www.perenti.com,,Perenti – ASX listed diversified global mining services group,31,175,18%,output_australia/screenshots/www_perenti_com_ccf42a61.png,excessive_inline_styles: 124 elements with inline styles | fixed_width_layout: 59 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.nine.com.au,,"nine.com.au -- the new ninemsn - News, Sport, TV, Entertainment, Lifestyle | Latest Breaking News Headlines from Australia and the world",31,175,18%,output_australia/screenshots/www_nine_com_au_f24775d8.png,excessive_inline_styles: 686 elements with inline styles | fixed_width_layout: 453 fixed-width declarations | excessive_images: 188 images on page | clashing_colors: 8 bright/clashing color values,
+https://www.lycopodium.com.au,,"Lycopodium Limited | The Science of Engineering, Maximising Commercial Value",29,175,17%,output_australia/screenshots/www_lycopodium_com_au_368ea305.png,excessive_inline_styles: 38 elements with inline styles | fixed_width_layout: 392 fixed-width declarations | no_css_framework: No modern CSS framework detected | too_many_fonts: 25 different font families,
+https://www.brickworks.com.au,,Home | Brickworks,28,175,16%,output_australia/screenshots/www_brickworks_com_au_72605d0f.png,excessive_inline_styles: 21 elements with inline styles | fixed_width_layout: 19 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 82 images on page,
+https://www.sandfire.com.au,,Sandfire - A global copper producer of significance,27,175,15%,output_australia/screenshots/www_sandfire_com_au_d723a8b6.png,fixed_width_layout: 123 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values | too_many_fonts: 13 different font families,
+https://www.beadellresources.com.au,,Beadell Resources Home Page,27,175,15%,output_australia/screenshots/www_beadellresources_com_au_bc670c74.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.tollgroup.com,,Toll Group - Providing Global Logistics & Transportation Solutions,26,175,15%,,excessive_inline_styles: 42 elements with inline styles | fixed_width_layout: 352 fixed-width declarations | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.superloop.com,,(no title),25,175,14%,,fixed_width_layout: 533 fixed-width declarations | clashing_colors: 9 bright/clashing color values | too_many_fonts: 32 different font families | no_favicon: No favicon link found,
+https://www.smec.com,,Engineering Positive Change - SMEC,24,175,14%,,fixed_width_layout: 22 fixed-width declarations | clashing_colors: 23 bright/clashing color values | spacer_gifs: 1 spacer/1x1 images,
+https://www.dulux.com.au,,Australia’s Most Trusted Paint Brand for Homes | Dulux Paint,23,175,13%,output_australia/screenshots/www_dulux_com_au_2f3f2864.png,excessive_inline_styles: 167 elements with inline styles | fixed_width_layout: 96 fixed-width declarations | excessive_images: 86 images on page,
+https://www.breville.com.au,,Breville | Australia | A World Leader in Kitchen Appliances,23,175,13%,,excessive_inline_styles: 117 elements with inline styles | fixed_width_layout: 178 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.ruralco.com.au,,Agricultural Products & Services for Australian Farmers | Nutrien Ag Solutions,23,175,13%,output_australia/screenshots/www_ruralco_com_au_6f9b8586.png,excessive_inline_styles: 25 elements with inline styles | fixed_width_layout: 4 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.stockland.com.au,,"Stockland | Residential, Retail, Land Lease Communities, Workplace, Logistics",23,175,13%,output_australia/screenshots/www_stockland_com_au_00a534af.png,excessive_inline_styles: 29 elements with inline styles | fixed_width_layout: 256 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.mirvac.com,,Mirvac | Award-Winning Australian Property Developer | Mirvac,23,175,13%,,excessive_inline_styles: 52 elements with inline styles | fixed_width_layout: 36 fixed-width declarations | excessive_images: 56 images on page,
+https://www.dreamworld.com.au,,Dreamworld | Australia’s Favourite Theme Park on the Gold Coast,23,175,13%,output_australia/screenshots/www_dreamworld_com_au_81c274b4.png,excessive_inline_styles: 104 elements with inline styles | fixed_width_layout: 111 fixed-width declarations | excessive_images: 57 images on page,
+https://www.cleanaway.com.au,,Cleanaway | Australia’s Leading Waste Management & Recycling Solutions Provider,23,175,13%,output_australia/screenshots/www_cleanaway_com_au_d74b562e.png,excessive_inline_styles: 63 elements with inline styles | fixed_width_layout: 41 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.alkane.com.au,,Alkane Resources | Gold & Antimony Producer | Australia & Sweden,21,175,12%,output_australia/screenshots/www_alkane_com_au_403ce67d.png,fixed_width_layout: 18 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.costa.com.au,,Penrith's #1 Air Conditioning Specialists | J&M Costa,21,175,12%,output_australia/screenshots/www_costa_com_au_ec8b3f0e.png,fixed_width_layout: 26 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.ridley.com.au,,Leading Animal Nutrition in Australia,21,175,12%,output_australia/screenshots/www_ridley_com_au_edc6814e.png,fixed_width_layout: 11 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 55 bright/clashing color values,
+https://www.cedar.com.au,,Cedar Bakery,21,175,12%,output_australia/screenshots/www_cedar_com_au_3258200d.png,fixed_width_layout: 7 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.polynovo.com.au,,Revolutionary Synthetic Skin Substitutes | PolyNovo,21,175,12%,output_australia/screenshots/www_polynovo_com_au_f2f78ddb.png,no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values | spacer_gifs: 2 spacer/1x1 images,
+https://www.opthea.com,,Opthea: Developing Novel Therapies to Treat Vision-Threatening Eye Diseases Including Wet AMD,21,175,12%,output_australia/screenshots/www_opthea_com_aeb566b5.png,fixed_width_layout: 149 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 25 bright/clashing color values,
+https://www.over.com.au,,over.com.au,20,175,11%,output_australia/screenshots/www_over_com_au_19f18b5e.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.sunrice.com.au,,"Rice Products, Recipes & Tips - SunRice",19,175,11%,output_australia/screenshots/www_sunrice_com_au_1b2c7d4a.png,fixed_width_layout: 131 fixed-width declarations | no_css_framework: No modern CSS framework detected | too_many_fonts: 8 different font families,
+https://www.southern-cross.com.au,,southern-cross.com.au,19,175,11%,,fixed_width_layout: 114 fixed-width declarations | no_css_framework: No modern CSS framework detected | too_many_fonts: 10 different font families,
+https://www.aristocrat.com,,A global gaming & technology company | Aristocrat Leisure Limited,18,175,10%,,excessive_inline_styles: 51 elements with inline styles | clashing_colors: 22 bright/clashing color values,
+https://www.boral.com.au,,Homepage | Boral,16,175,9%,output_australia/screenshots/www_boral_com_au_d2955b41.png,fixed_width_layout: 38 fixed-width declarations | spacer_gifs: 1 spacer/1x1 images,
+https://www.clinuvel.com,,Home - CLINUVEL,16,175,9%,output_australia/screenshots/www_clinuvel_com_49e9c08f.png,fixed_width_layout: 25 fixed-width declarations | clashing_colors: 22 bright/clashing color values,
+https://www.lendlease.com,,Australia Home | Lendlease,13,175,7%,output_australia/screenshots/www_lendlease_com_4663fcba.png,fixed_width_layout: 74 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.watpac.com.au,,Building the best together - BESIX Watpac,13,175,7%,output_australia/screenshots/www_watpac_com_au_2c398f3c.png,no_css_framework: No modern CSS framework detected | spacer_gifs: 1 spacer/1x1 images,
+https://www.adco.com.au,,"Office Furniture Melbourne | Office Chairs, Desks & Workstations - Adco Office Furniture",13,175,7%,output_australia/screenshots/www_adco_com_au_09483043.png,fixed_width_layout: 7 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.bluescope.com,,BlueScope.com - Home Page,13,175,7%,output_australia/screenshots/www_bluescope_com_7638b505.png,fixed_width_layout: 11 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.reece.com.au,,"Reece | Plumbing, Bathroom & Trade Supplies",13,175,7%,output_australia/screenshots/www_reece_com_au_351bea9d.png,no_css_framework: No modern CSS framework detected | excessive_images: 52 images on page | no_favicon: No favicon link found,
+https://www.incitecpivot.com.au,,Incitec Pivot Fertilisers | Incitec Pivot Fertilisers,13,175,7%,output_australia/screenshots/www_incitecpivot_com_au_d091d342.png,fixed_width_layout: 223 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.tassal.com.au,,Home - Tassal Aussie Seafood,13,175,7%,,no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.northline.com.au,,Australia’s Global Logistics People | Northline,13,175,7%,output_australia/screenshots/www_northline_com_au_7f742ee8.png,fixed_width_layout: 6 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.lendlease.com,,Australia Home | Lendlease,13,175,7%,output_australia/screenshots/www_lendlease_com_4663fcba.png,fixed_width_layout: 74 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.monadelphous.com.au,,Monadelphous,13,175,7%,output_australia/screenshots/www_monadelphous_com_au_9aed7e3c.png,no_css_framework: No modern CSS framework detected | spacer_gifs: 1 spacer/1x1 images,
+https://www.cardno.com,,Stantec,13,175,7%,output_australia/screenshots/www_cardno_com_8376d4c9.png,fixed_width_layout: 173 fixed-width declarations | excessive_images: 57 images on page,
+https://www.ardentleisure.com.au,,Coast Entertainment Holdings,13,175,7%,output_australia/screenshots/www_ardentleisure_com_au_cad09a43.png,fixed_width_layout: 11 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.iress.com,,"Market-leading financial services software
+            
+            
+                
+                    - Iress",13,175,7%,output_australia/screenshots/www_iress_com_839bb7ed.png,no_css_framework: No modern CSS framework detected | spacer_gifs: 1 spacer/1x1 images,
+https://www.sevenwestmedia.com.au,,Seven West Media,13,175,7%,output_australia/screenshots/www_sevenwestmedia_com_au_e1c9ff08.png,fixed_width_layout: 86 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.hutchinsonbuilders.com.au,,Home / Hutchies,8,175,5%,output_australia/screenshots/www_hutchinsonbuilders_com_au_7c185ec4.png,no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.bega.net.au,,Home | Bega Cheese,8,175,5%,output_australia/screenshots/www_bega_net_au_35386143.png,fixed_width_layout: 9 fixed-width declarations,
+https://www.elders.com.au,,Elders | Rural Supplies & Agricultural Services Australia,8,175,5%,output_australia/screenshots/www_elders_com_au_ac8b4090.png,spacer_gifs: 1 spacer/1x1 images,
+https://www.linfox.com,,Homepage - Linfox,8,175,5%,output_australia/screenshots/www_linfox_com_c95fe48c.png,clashing_colors: 23 bright/clashing color values,
+https://www.aveo.com.au,,Aveo Retirement Villages | Find Your Perfect Community,8,175,5%,output_australia/screenshots/www_aveo_com_au_9d14f14c.png,fixed_width_layout: 41 fixed-width declarations,
+https://www.aurecongroup.com,,"Aurecon | An Asia Pacific engineering, design and advisory company",8,175,5%,output_australia/screenshots/www_aurecongroup_com_2d948795.png,spacer_gifs: 1 spacer/1x1 images,
+https://www.vocus.com.au,,Vocus - Fibre and Network Solutions Provider | Vocus,8,175,5%,output_australia/screenshots/www_vocus_com_au_0190a8bc.png,fixed_width_layout: 62 fixed-width declarations,
+https://www.smartgroup.com.au,,Smartgroup - Salary packaging made easy,8,175,5%,output_australia/screenshots/www_smartgroup_com_au_0809cf24.png,fixed_width_layout: 412 fixed-width declarations,
+https://www.deicorp.com.au,,Welcome to Deicorp  - Leading Property Developers in Sydney,5,175,3%,output_australia/screenshots/www_deicorp_com_au_24efc854.png,no_css_framework: No modern CSS framework detected,
+https://www.csr.com.au,,CSR Building Products - Australia and New Zealand,5,175,3%,output_australia/screenshots/www_csr_com_au_521e18e7.png,no_css_framework: No modern CSS framework detected,
+https://www.ozminerals.com,,A modern mining company | OZ Minerals,5,175,3%,output_australia/screenshots/www_ozminerals_com_ad6460dd.png,no_css_framework: No modern CSS framework detected,
+https://www.followmont.com.au,,(no title),5,175,3%,output_australia/screenshots/www_followmont_com_au_0a56228e.png,no_css_framework: No modern CSS framework detected,
+https://www.ghd.com,,"GHD | Engineering, Architecture & Construction Services",5,175,3%,output_australia/screenshots/www_ghd_com_33273075.png,no_css_framework: No modern CSS framework detected,
+https://www.navitas.com,,Home - Navitas,5,175,3%,,excessive_images: 145 images on page,
+https://www.multiplex.global,,,0,0,0%,,,Failed to fetch HTML
+https://www.probuild.com.au,,,0,0,0%,output_australia/screenshots/www_probuild_com_au_6bd1b330.png,,Failed to fetch HTML
+https://www.cockrams.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.badge.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.northwestconstruction.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.nufarm.com,,,0,0,0%,output_australia/screenshots/www_nufarm_com_49007aca.png,,Failed to fetch HTML
+https://www.saracen.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.stbarbara.com.au,,,0,0,0%,output_australia/screenshots/www_stbarbara_com_au_53ee70c2.png,,Failed to fetch HTML
+https://www.aurelia.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.dacianresources.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.mincor.com.au,,,0,0,0%,output_australia/screenshots/www_mincor_com_au_3f0c4a69.png,,Failed to fetch HTML
+https://www.inghams.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.select-harvests.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.murraysungroup.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.barossa.com,,,0,0,0%,,,Failed to fetch HTML
+https://www.aurizon.com.au,,Aurizon — Australia's largest rail freight operator,0,175,0%,,,
+https://www.k-n.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.centurions.com.au,,,0,0,0%,output_australia/screenshots/www_centurions_com_au_94ac68ce.png,,Failed to fetch HTML
+https://www.sct.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.peetlimited.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.calibregroup.com,,,0,0,0%,,,Failed to fetch HTML
+https://www.sealink.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.hansen.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.redbelly.com.au,,,0,0,0%,output_australia/screenshots/www_redbelly_com_au_1733e0e7.png,,Failed to fetch HTML
+https://www.downer.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.seven.com.au,,,0,0,0%,output_australia/screenshots/www_seven_com_au_620d0090.png,,Failed to fetch HTML
+https://www.primemedia.com.au,,,0,0,0%,output_australia/screenshots/www_primemedia_com_au_1a5d8c7d.png,,Failed to fetch HTML
+https://www.ooh.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.mcmillanshakespeare.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.iperformance.com.au,,,0,0,0%,output_australia/screenshots/www_iperformance_com_au_15f6d6d9.png,,Failed to fetch HTML
+https://www.ainsworth.com.au,,,0,0,0%,,,Failed to fetch HTML
+https://www.mesoblast.com,,,0,0,0%,,,Failed to fetch HTML
+https://www.paradigm.com.au,,,0,0,0%,,,Failed to fetch HTML

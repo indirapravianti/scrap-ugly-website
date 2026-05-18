@@ -1,0 +1,103 @@
+URL,Final URL,Title,Ugliness Score,Max Score,Score %,Screenshot,Flags,Error
+https://www.hazama.co.jp,,ha | za | ma,46,175,26%,output/screenshots/www_hazama_co_jp_460b0d6b.png,excessive_inline_styles: 211 elements with inline styles | fixed_width_layout: 213 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 106 images on page | no_favicon: No favicon link found | spacer_gifs: 1 spacer/1x1 images | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.marutomo.co.jp,,鰹節(かつおぶし)・だしの素・つゆのマルトモ,39,175,22%,output/screenshots/www_marutomo_co_jp_4146c8c6.png,excessive_inline_styles: 21 elements with inline styles | fixed_width_layout: 109 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 182 images on page | clashing_colors: 22 bright/clashing color values | no_favicon: No favicon link found,
+https://www.graphtec.co.jp,,グラフテック - GRAPHTEC -,37,175,21%,output/screenshots/www_graphtec_co_jp_5af56039.png,excessive_inline_styles: 23 elements with inline styles | fixed_width_layout: 101 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 24 bright/clashing color values | too_many_fonts: 10 different font families,
+https://www.okumura.co.jp,,株式会社オクムラ – 三重県松阪市を拠点に総合パイプオンリーワンメーカーを目指しています,36,175,21%,output/screenshots/www_okumura_co_jp_029cc2e6.png,excessive_inline_styles: 85 elements with inline styles | fixed_width_layout: 166 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 84 images on page | clashing_colors: 22 bright/clashing color values,
+https://www.nissha.com,,NISSHA株式会社,32,175,18%,output/screenshots/www_nissha_com_177cfe39.png,no_viewport: No viewport meta tag (not mobile-friendly) | fixed_width_layout: 7 fixed-width declarations | no_css_framework: No modern CSS framework detected | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.chuo-kensetsu.co.jp,,倉敷 | 中央建設株式会社,31,175,18%,output/screenshots/www_chuo-kensetsu_co_jp_6b0e98a3.png,excessive_inline_styles: 23 elements with inline styles | fixed_width_layout: 24 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.seino.co.jp,,西濃運輸 | トップ,30,175,17%,output/screenshots/www_seino_co_jp_6247b936.png,excessive_inline_styles: 25 elements with inline styles | fixed_width_layout: 70 fixed-width declarations | no_css_framework: No modern CSS framework detected | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.fukutsu.co.jp,,福山通運,30,175,17%,output/screenshots/www_fukutsu_co_jp_8e3a7360.png,no_viewport: No viewport meta tag (not mobile-friendly) | fixed_width_layout: 8 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 89 images on page,
+https://www.marukome.co.jp,,日本のあたたかさ、未来へ。マルコメ,26,175,15%,output/screenshots/www_marukome_co_jp_2f3ed9a8.png,fixed_width_layout: 4 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 124 images on page | spacer_gifs: 1 spacer/1x1 images,
+https://www.techno-ryowa.co.jp,,環境のトータルエンジニアリング企業｜株式会社テクノ菱和,26,175,15%,output/screenshots/www_techno-ryowa_co_jp_2848dab2.png,fixed_width_layout: 37 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 62 images on page | clashing_colors: 23 bright/clashing color values,
+https://www.haseko.co.jp,,株式会社長谷工コーポレーション｜住まいと暮らしの創造企業グループ,25,175,14%,output/screenshots/www_haseko_co_jp_da5cea95.png,no_viewport: No viewport meta tag (not mobile-friendly) | fixed_width_layout: 16 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.haseko.co.jp,,株式会社長谷工コーポレーション｜住まいと暮らしの創造企業グループ,25,175,14%,output/screenshots/www_haseko_co_jp_da5cea95.png,no_viewport: No viewport meta tag (not mobile-friendly) | fixed_width_layout: 16 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.makino.co.jp,,株式会社牧野フライス製作所,24,175,14%,output/screenshots/www_makino_co_jp_25388601.png,excessive_inline_styles: 21 elements with inline styles | fixed_width_layout: 338 fixed-width declarations | too_many_fonts: 13 different font families,
+https://www.tonami.co.jp,,トナミ運輸株式会社,24,175,14%,output/screenshots/www_tonami_co_jp_194a1eb8.png,fixed_width_layout: 12 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values | no_favicon: No favicon link found,
+https://www.okuma.co.jp,,オークマ株式会社,23,175,13%,output/screenshots/www_okuma_co_jp_b432dff0.png,fixed_width_layout: 15 fixed-width declarations | animated_gifs: 4 GIF images | clashing_colors: 22 bright/clashing color values,
+https://www.shinryo.com,,新菱冷熱工業株式会社,23,175,13%,output/screenshots/www_shinryo_com_edadae58.png,excessive_inline_styles: 26 elements with inline styles | fixed_width_layout: 16 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.tabuchi.co.jp,,水道用給水、空調器具メーカー | 株式会社タブチ（TBC）,21,175,12%,output/screenshots/www_tabuchi_co_jp_c241cdab.png,fixed_width_layout: 41 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.nichirei.co.jp,,株式会社ニチレイ,21,175,12%,output/screenshots/www_nichirei_co_jp_39d8c69e.png,fixed_width_layout: 4 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 52 images on page | no_favicon: No favicon link found,
+https://www.ichibiki.co.jp,,イチビキ 公式サイト | 名古屋のみそ・しょうゆ・つゆメーカー,21,175,12%,output/screenshots/www_ichibiki_co_jp_4d5b2ae8.png,fixed_width_layout: 25 fixed-width declarations | excessive_images: 55 images on page | clashing_colors: 22 bright/clashing color values,
+https://www.pressance.co.jp,,プレサンス｜分譲マンション・戸建住宅の総合不動産デベロッパー,21,175,12%,output/screenshots/www_pressance_co_jp_de9717ea.png,fixed_width_layout: 42 fixed-width declarations | no_css_framework: No modern CSS framework detected | spacer_gifs: 1 spacer/1x1 images,
+https://www.nisso-ind.co.jp,,日創工業株式会社 - 私たちのモノ創りへの想いはMarket Valueを超えていく,21,175,12%,output/screenshots/www_nisso-ind_co_jp_6a1c20e0.png,fixed_width_layout: 4 fixed-width declarations | no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.anabuki.co.jp,,穴吹工務店｜コーポレートサイト,20,175,11%,output/screenshots/www_anabuki_co_jp_1a0429d3.png,fixed_width_layout: 4 fixed-width declarations | no_css_framework: No modern CSS framework detected | old_doctype: Uses old HTML doctype (XHTML/HTML4/transitional),
+https://www.major7.net,,マンションデベロッパー大手7社の新築マンション情報サイト | メジャーセブン,20,175,11%,output/screenshots/www_major7_net_5b85b218.png,fixed_width_layout: 63 fixed-width declarations | animated_gifs: 43 GIF images | excessive_images: 93 images on page,
+https://www.hioki.co.jp,,HIOKI – 日置電機株式会社｜製品・サービス,18,175,10%,output/screenshots/www_hioki_co_jp_2fe9b12f.png,fixed_width_layout: 34 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 68 images on page,
+https://www.morinaga.co.jp,,森永製菓株式会社 - おいしく、たのしく、すこやかに,18,175,10%,output/screenshots/www_morinaga_co_jp_ef8c3f29.png,fixed_width_layout: 21 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 89 images on page,
+https://www.nippn.co.jp,,株式会社ニップン,18,175,10%,output/screenshots/www_nippn_co_jp_321868b3.png,fixed_width_layout: 5 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 95 images on page,
+https://www.toyobo.co.jp,,【TOYOBO】東洋紡,18,175,10%,output/screenshots/www_toyobo_co_jp_f2efeaf5.png,fixed_width_layout: 20 fixed-width declarations | no_css_framework: No modern CSS framework detected | excessive_images: 65 images on page,
+https://www.daishinkogyo.co.jp,,ダイシン工業株式会社 | オフィス家具、書庫、スライドキャビネット、医療用棚・家具、ツールケースの製造・OEM製品,18,175,10%,,no_css_framework: No modern CSS framework detected | excessive_images: 76 images on page | clashing_colors: 22 bright/clashing color values,
+https://www.maeda.co.jp,,前田建設工業株式会社,17,175,10%,output/screenshots/www_maeda_co_jp_13ab9f61.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected,
+https://www.tsugami.co.jp,,株式会社ツガミ,17,175,10%,output/screenshots/www_tsugami_co_jp_7bff8e4e.png,no_css_framework: No modern CSS framework detected | animated_gifs: 34 GIF images | excessive_images: 84 images on page,
+https://www.daicolor.co.jp,,大日精化工業株式会社,17,175,10%,output/screenshots/www_daicolor_co_jp_36b48092.png,no_viewport: No viewport meta tag (not mobile-friendly) | no_css_framework: No modern CSS framework detected,
+https://www.kubota.co.jp,,株式会社クボタ,16,175,9%,output/screenshots/www_kubota_co_jp_47d688f3.png,fixed_width_layout: 12 fixed-width declarations | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.goldcrest.co.jp,,【公式】ハイグレードマンションのゴールドクレスト,16,175,9%,output/screenshots/www_goldcrest_co_jp_f7cf870c.png,fixed_width_layout: 26 fixed-width declarations | no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.tobishima.co.jp,,飛島建設,15,175,9%,output/screenshots/www_tobishima_co_jp_bd0bc1db.png,deprecated_html_tags: Found: font | no_css_framework: No modern CSS framework detected,
+https://www.maezawa.co.jp,,トップページ | 前澤工業株式会社,15,175,9%,output/screenshots/www_maezawa_co_jp_1f6373ae.png,excessive_inline_styles: 59 elements with inline styles | no_css_framework: No modern CSS framework detected,
+https://www.nishimatsu.co.jp,,まかせられる人が、いる。 西松建設株式会社,13,175,7%,output/screenshots/www_nishimatsu_co_jp_5a78cdee.png,fixed_width_layout: 4 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.fujita.co.jp,,株式会社フジタ公式サイト,13,175,7%,output/screenshots/www_fujita_co_jp_3bc89525.png,fixed_width_layout: 51 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.sato-kogyo.co.jp,,ホーム | 佐藤工業株式会社,13,175,7%,output/screenshots/www_sato-kogyo_co_jp_d3c5974b.png,no_css_framework: No modern CSS framework detected | clashing_colors: 22 bright/clashing color values,
+https://www.kuroda-precision.co.jp,,黒田精工株式会社,13,175,7%,output/screenshots/www_kuroda-precision_co_jp_1c1f68bc.png,fixed_width_layout: 4 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.amada.co.jp,,アマダ｜総合加工機械メーカー,13,175,7%,output/screenshots/www_amada_co_jp_90d193d6.png,fixed_width_layout: 6 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.kyodoprinting.co.jp,,TOMOWEL 共同印刷株式会社,13,175,7%,output/screenshots/www_kyodoprinting_co_jp_fdb8c73e.png,fixed_width_layout: 21 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.fujioil.co.jp,,不二製油株式会社,13,175,7%,output/screenshots/www_fujioil_co_jp_df704464.png,fixed_width_layout: 52 fixed-width declarations | excessive_images: 55 images on page,
+https://www.kikkoman.co.jp,,キッコーマン株式会社,13,175,7%,output/screenshots/www_kikkoman_co_jp_03de7b47.png,fixed_width_layout: 53 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.kandenko.co.jp,,関電工,13,175,7%,output/screenshots/www_kandenko_co_jp_21b38707.png,fixed_width_layout: 17 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.comsys-hd.co.jp,,コムシスホールディングス株式会社,13,175,7%,output/screenshots/www_comsys-hd_co_jp_0c3d31aa.png,fixed_width_layout: 37 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.sagawa-exp.co.jp,,【佐川急便】佐川急便株式会社＜ＳＧホールディングスグループ＞,13,175,7%,output/screenshots/www_sagawa-exp_co_jp_bbf5d904.png,fixed_width_layout: 10 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.nipponkayaku.co.jp,,世界的すきま発想。日本化薬株式会社,13,175,7%,output/screenshots/www_nipponkayaku_co_jp_ff84482e.png,fixed_width_layout: 13 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.toagosei.co.jp,,東亞合成株式会社,13,175,7%,output/screenshots/www_toagosei_co_jp_17204103.png,fixed_width_layout: 7 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.kobelco.co.jp,,KOBELCO 神戸製鋼,13,175,7%,output/screenshots/www_kobelco_co_jp_c8a57faf.png,fixed_width_layout: 19 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.daido.co.jp,,大同特殊鋼,13,175,7%,output/screenshots/www_daido_co_jp_7bce35f0.png,fixed_width_layout: 17 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.pacific-metals.co.jp,,大平洋金属株式会社,13,175,7%,output/screenshots/www_pacific-metals_co_jp_c7a51264.png,fixed_width_layout: 24 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.unitika.co.jp,,UNITIKA ユニチカ株式会社,13,175,7%,output/screenshots/www_unitika_co_jp_445dd839.png,fixed_width_layout: 17 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.tamura-ss.co.jp,,タムラ製作所,13,175,7%,output/screenshots/www_tamura-ss_co_jp_0236d1e2.png,fixed_width_layout: 20 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.shibaura.co.jp,,芝浦メカトロニクス株式会社,13,175,7%,output/screenshots/www_shibaura_co_jp_5bc3f4f3.png,fixed_width_layout: 38 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.sanken-ele.co.jp,,サンケン電気株式会社 ｜サンケン電気株式会社,13,175,7%,output/screenshots/www_sanken-ele_co_jp_e30f6667.png,fixed_width_layout: 32 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.oiles.co.jp,,オイレス工業株式会社,13,175,7%,,fixed_width_layout: 28 fixed-width declarations | no_css_framework: No modern CSS framework detected,
+https://www.noritz.co.jp,,ホーム | 株式会社ノーリツ,10,175,6%,,no_css_framework: No modern CSS framework detected | excessive_images: 56 images on page,
+https://www.mizkan.co.jp,,ミツカングループ - やがて、いのちに変わるもの。,10,175,6%,output/screenshots/www_mizkan_co_jp_2bcdc0d0.png,no_css_framework: No modern CSS framework detected | excessive_images: 201 images on page,
+https://www.yurtec.co.jp,,ユアテック 東北電力グループ,10,175,6%,output/screenshots/www_yurtec_co_jp_b4c7972f.png,excessive_inline_styles: 24 elements with inline styles,
+https://www.nittsu.co.jp,,NXグループ 日本通運,10,175,6%,output/screenshots/www_nittsu_co_jp_2218f9c2.png,no_css_framework: No modern CSS framework detected | excessive_images: 76 images on page,
+https://www.oki.com/jp/,,OKI,8,175,5%,output/screenshots/www_oki_com_a018b67f.png,no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.aica.co.jp,,化学とデザインの融合から、新たな価値を生み出すアイカ工業の公式サイト。,8,175,5%,output/screenshots/www_aica_co_jp_afe5ff36.png,no_css_framework: No modern CSS framework detected | no_favicon: No favicon link found,
+https://www.toda.co.jp,,戸田建設株式会社,5,175,3%,output/screenshots/www_toda_co_jp_ad8591ad.png,no_css_framework: No modern CSS framework detected,
+https://www.kuraray.co.jp,,トップページ | 株式会社クラレ,5,175,3%,output/screenshots/www_kuraray_co_jp_ad3ee7aa.png,no_css_framework: No modern CSS framework detected,
+https://www.teijin.co.jp,,帝人株式会社,5,175,3%,output/screenshots/www_teijin_co_jp_049e85e4.png,no_css_framework: No modern CSS framework detected,
+https://www.gunze.co.jp,,グンゼ株式会社,5,175,3%,output/screenshots/www_gunze_co_jp_940fff51.png,no_css_framework: No modern CSS framework detected,
+https://www.shintokogyo.co.jp,,有限会社 新陶工業 ｜ 東京都新宿区 ｜ タイル・石工事のことならお任せください,5,175,3%,output/screenshots/www_shintokogyo_co_jp_471aba13.png,no_css_framework: No modern CSS framework detected,
+https://www.yokowo.co.jp,,株式会社 ヨコオ,5,175,3%,output/screenshots/www_yokowo_co_jp_0115379b.png,no_css_framework: No modern CSS framework detected,
+https://www.sanki.co.jp,,三機工業株式会社,5,175,3%,output/screenshots/www_sanki_co_jp_9a9d933e.png,no_css_framework: No modern CSS framework detected,
+https://www.kumagai.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.tokyu-cnst.co.jp,,,0,0,0%,output/screenshots/www_tokyu-cnst_co_jp_da134dc1.png,,Failed to fetch HTML
+https://www.aoki-const.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.tsubakimoto.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.ntn.co.jp,,,0,0,0%,output/screenshots/www_ntn_co_jp_b4e9e936.png,,Failed to fetch HTML
+https://www.thk.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.anritsu.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.citizen-machinery.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.kurimoto.co.jp,,,0,0,0%,output/screenshots/www_kurimoto_co_jp_65134f37.png,,Failed to fetch HTML
+https://www.ebara.co.jp,,,0,0,0%,output/screenshots/www_ebara_co_jp_373ae538.png,,Failed to fetch HTML
+https://www.takagi-jyusetu.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.tosho-printing.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.sanko-p.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.ariake-japan.com,,,0,0,0%,,,Failed to fetch HTML
+https://www.kyowa-exeo.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.mirait.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.kyudenko.co.jp,,株式会社 クラフティア,0,175,0%,output/screenshots/www_kyudenko_co_jp_e0e7639b.png,,
+https://www.meitetsu-transport.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.hacobu.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.fujikura-kasei.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.sakata-inx.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.nssmc.com/,,,0,0,0%,,,Failed to fetch HTML
+https://www.hitachi-metals.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.yamatokogyosho.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.yamato-steel.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.meiko-elec.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.nihon-parkerizing.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.keihin-ele.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.daishinku.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.japan-pile.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.takasago-thermal.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.nippon-dry.co.jp,,,0,0,0%,,,Failed to fetch HTML
+https://www.pascal.co.jp,,,0,0,0%,,,Failed to fetch HTML
